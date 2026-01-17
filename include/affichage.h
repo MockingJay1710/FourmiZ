@@ -1,17 +1,3 @@
-/*************************************************************
-
-               Fichier entete de affichage.cpp
-
-    ------------------------------------------------------
- Auteurs : équipe pédagogique ALGPR
- Date : 01/10/2005
- Modifié : 10/04/2013, 04/11/2013 (Vincent Tourre)
- Fichier: affichage.h
- But: prototypes des fonctions permettant de gérer l'affichage
-      de fourmis, du monde dans lequel elles évoluent (nourriture
-      et obstacles) et des pheromones
-
-*************************************************************/
 
 #ifndef AFFICHAGE_H
 #define AFFICHAGE_H

@@ -137,6 +137,8 @@ int init_affichage(int L, int H)
   int i, j;
 
   // Initialisation X11
+  XInitThreads();
+
   if ((display = XOpenDisplay(NULL)) == NULL)
   {
     cerr << "Erreur (InitAffichage) : connection avec X impossible : X " << 
@@ -207,6 +209,9 @@ int init_affichage(int L, int H)
 
   // affiche la fenetre
   XMapWindow(display, w);
+
+  XFlush(display);
+
 
   // on en profite pour initialiser le générateur de nb aléatoire, avec la date
   // courante

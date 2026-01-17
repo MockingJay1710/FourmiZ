@@ -15,7 +15,9 @@ set(CMAKE_CXX_STANDARD_REQUIRED True)
 file(GLOB SRC_FILES "src/*.cpp")
 
 # Create the executable
-add_executable(main ${SRC_FILES})
+add_executable(main ${SRC_FILES}
+        src/monde.cpp
+        src/fourmi.cpp)
 
 # Add includes directory
 target_include_directories(main PRIVATE include)

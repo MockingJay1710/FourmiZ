@@ -1,0 +1,65 @@
+# =========================
+# Build directories (CMake / CLion)
+# =========================
+build/
+cmake-build-*/
+cmake-build-debug/
+cmake-build-release/
+
+# =========================
+# CMake generated files (root)
+# =========================
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+CMakeConfigureLog.yaml
+CMakeDirectoryInformation.cmake
+CMakeScratch/
+Testing/
+
+# =========================
+# Ninja / Make
+# =========================
+build.ninja
+rules.ninja
+*.ninja
+progress.marks
+
+# =========================
+# Object & dependency files
+# =========================
+*.o
+*.o.d
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+
+# =========================
+# Executables
+# =========================
+main
+a.out
+
+# =========================
+# CLion / JetBrains
+# =========================
+.idea/
+*.iml
+clion-*.txt
+
+# =========================
+# OS specific
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Temporary / logs
+# =========================
+*.log
+*.tmp
+*.swp
+*.swo

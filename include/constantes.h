@@ -1,15 +1,3 @@
-/*************************************************************
-
-              Définition de constantes Fourmiz
-
-    ------------------------------------------------------
-
- Auteurs : équipe pédagogique ALGPR/ALGOR
- Modifié : 10/04/2013, 04/11/2013 (Vincent Tourre) 2024 (Hugues Digonnet)
- Fichier: constantes.h
- But: définition de constantes relatives à Fourmiz
-
-*************************************************************/
 
 #ifndef CONSTANTES_H
 #define CONSTANTES_H
